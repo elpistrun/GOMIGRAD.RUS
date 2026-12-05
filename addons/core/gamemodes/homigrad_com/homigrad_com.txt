@@ -1,0 +1,7 @@
+"homigrad_com"
+{
+	"base"		"sandbox"
+	"title"		"Original Gomigrad"
+	"maps"		"^gm_|^hg_|^zs_|^rp_|^ttt_|^mu_"
+	"menusystem"	"1"
+}
